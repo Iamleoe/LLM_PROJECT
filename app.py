@@ -12,7 +12,7 @@ prompt = "Give 5 Frequently asked Interview questions with answers for the job r
 client = Groq(api_key = key)
 if st.button("Generate"):
   response = client.chat.completions.create(
-                          model = mymodel,
+                          model = myModel,
                           messages = [
                             {
                               "role" : "system",
