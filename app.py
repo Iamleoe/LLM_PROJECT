@@ -45,7 +45,6 @@ with st.sidebar:
         st.write("### Technical Skills")
         st.write("- Python")
         st.write("- Web Development")
-        st.write("- Machine Learning")
 
         st.write("### Projects")
         st.write("- HealAra")
