@@ -3,3 +3,4 @@ import groq
 st.set_page_config(page_title = "myapp_llm" , layout = "centered")
 st.title("AI Interview Assistant")
 st.caption("Launched by Eileen prasad")
+st.caption("This application will generates questions and answers for inteerviews")
